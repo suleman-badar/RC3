@@ -10,8 +10,6 @@ from .config import settings
 from .db import ensure_indexes, get_db
 from .routers import analytics, applications, auth, interviews, jobs, notifications, profile, search
 
-import utils.transport
-import utils.session
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("evident")
 
